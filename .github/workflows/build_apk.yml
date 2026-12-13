@@ -5174,7 +5174,7 @@ jobs:
 
           mkdir -p build/classes build/dex build/libs app/build/outputs/apk/debug
 
-          curl -fsSL -o build/libs/webkit.aar "https://dl.google.com/dl/android/maven2/androidx/webkit/webkit/1.12.1/webkit/1.12.1.aar"
+          curl -fsSL -o build/libs/webkit.aar "https://dl.google.com/dl/android/maven2/androidx/webkit/webkit/1.12.1/webkit-1.12.1.aar"
           curl -fsSL -o build/libs/annotation.jar "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.5.0/annotation-1.5.0.jar"
           curl -fsSL -o build/libs/core.aar "https://dl.google.com/dl/android/maven2/androidx/core/core/1.12.0/core-1.12.0.aar"
           unzip -p build/libs/webkit.aar classes.jar > build/libs/webkit.jar
